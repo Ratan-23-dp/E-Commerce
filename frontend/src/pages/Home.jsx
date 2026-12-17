@@ -96,11 +96,6 @@ export default function Home() {
               Clean gear built for everyday productivity. Browse, filter, and order in seconds.
             </p>
           </div>
-          {customer && (
-            <div style={{ fontSize: 14, color: 'var(--text-muted)' }}>
-              Signed in as <strong style={{ color: 'var(--text)' }}>{customer.name}</strong>
-            </div>
-          )}
         </section>
 
         <section className="card filters-bar">
